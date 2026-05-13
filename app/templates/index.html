@@ -1,0 +1,351 @@
+{% extends "base.html" %}
+
+{% block title %}НейроПрактика — практический курс по ИИ{% endblock %}
+
+{% block content %}
+  <section class="hero">
+    <div class="hero-noise" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">Практический ИИ-воркшоп для рабочих задач</p>
+      <h1>Соберите <span>ИИ-систему</span> для работы вместо папки промптов</h1>
+      <p class="lead">
+        НейроПрактика — 4-недельный практикум для предпринимателей, фрилансеров,
+        менеджеров, маркетологов, авторов и малых команд. Переводим ИИ из
+        «попробовал пару раз» в понятные сценарии: ресёрч, документы, таблицы,
+        контент, клиентская коммуникация и no-code автоматизация.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="#apply">Оставить заявку</a>
+        <a class="button secondary" href="#workflows">Смотреть workflow</a>
+      </div>
+      <div class="trust-chips" aria-label="Коротко о результате">
+        <span>8 живых встреч</span>
+        <span>Шаблоны промптов</span>
+        <span>Финальная сборка процесса</span>
+      </div>
+    </div>
+
+    <div class="hero-visual hero-stage" aria-label="Визуальная композиция курса">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="ai-letters" aria-hidden="true">AI</div>
+      <article class="creator-card hero-mentor-card">
+        <div class="creator-portrait media-portrait">
+          <img src="{{ url_for('static', path='/img/media/mentor-photo.jpg') }}" alt="Автор практикума по ИИ-процессам">
+        </div>
+        <div class="creator-meta">
+          <p>Автор практикума</p>
+          <strong>Ментор по ИИ-процессам</strong>
+          <small>Помогает собрать сценарии от промпта до документа, таблицы или заявки.</small>
+          <div class="hero-tools tool-dock" aria-label="Инструменты">
+            <span><img class="dock-logo" src="{{ url_for('static', path='/img/logos/openai.svg') }}?v=2" alt="">ChatGPT</span>
+            <span><img class="dock-logo" src="{{ url_for('static', path='/img/logos/google-sheets.svg') }}" alt="">Sheets</span>
+            <span><img class="dock-logo" src="{{ url_for('static', path='/img/logos/notion.svg') }}" alt="">Notion</span>
+          </div>
+        </div>
+      </article>
+      <article class="assistant-panel">
+        <div class="window-dots"><i></i><i></i><i></i></div>
+        <p class="panel-label">AI assistant / рабочий сценарий</p>
+        <strong>Задача: подготовить КП</strong>
+        <ul>
+          <li>Уточнить вводные клиента</li>
+          <li>Собрать структуру предложения</li>
+          <li>Вывести чеклист контроля</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="tools-ecosystem" id="tools">
+    <div>
+      <p class="eyebrow">Экосистема инструментов</p>
+      <h2>Не логотипы ради логотипов: каждый сервис привязан к рабочей роли</h2>
+    </div>
+    <div class="tool-belt" aria-label="Инструменты в программе">
+      <article class="tool-card tool-chatgpt"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/openai.svg') }}?v=2" alt="ChatGPT logo"><strong>ChatGPT</strong><small>черновики и идеи</small></article>
+      <article class="tool-card tool-gemini"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/gemini.svg') }}" alt="Gemini logo"><strong>Gemini</strong><small>ресёрч и сравнение</small></article>
+      <article class="tool-card tool-claude"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/anthropic.svg') }}" alt="Claude / Anthropic logo"><strong>Claude</strong><small>длинные тексты</small></article>
+      <article class="tool-card tool-notion"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/notion.svg') }}" alt="Notion logo"><strong>Notion</strong><small>база шаблонов</small></article>
+      <article class="tool-card tool-sheets"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/google-sheets.svg') }}" alt="Google Sheets logo"><strong>Google Sheets</strong><small>таблицы и статусы</small></article>
+      <article class="tool-card tool-telegram"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/telegram.svg') }}" alt="Telegram logo"><strong>Telegram</strong><small>уведомления</small></article>
+      <article class="tool-card tool-canva"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/canva.svg') }}" alt="Canva logo mark"><strong>Canva</strong><small>контент-черновики</small></article>
+      <article class="tool-card tool-make"><img class="tool-logo" src="{{ url_for('static', path='/img/logos/make.svg') }}" alt="Make logo"><strong>Make</strong><small>простые цепочки</small></article>
+    </div>
+    <div class="tool-chain" aria-label="Как инструменты собираются в рабочий процесс">
+      <span>Вводные</span>
+      <b></b>
+      <span>ИИ-черновик</span>
+      <b></b>
+      <span>Документ / таблица</span>
+      <b></b>
+      <span>Контроль результата</span>
+    </div>
+  </section>
+
+  <section class="section audience-section" id="audience">
+    <div class="section-copy">
+      <p class="eyebrow">Для кого</p>
+      <h2>Для людей, у которых уже есть задачи, сроки и клиенты, а не желание «поиграться с нейросетями»</h2>
+      <p>
+        Практикум подходит тем, кто хочет встроить ИИ в регулярную работу:
+        от первого вопроса клиенту до готового документа, контент-плана или таблицы задач.
+      </p>
+    </div>
+    <div class="audience-board">
+      <article><span>owner</span><h3>Предприниматель</h3><p>Брифы, гипотезы, письма, регламенты, быстрый ресёрч рынка.</p></article>
+      <article><span>maker</span><h3>Фрилансер</h3><p>КП, упаковка услуги, ответы клиентам, план работ и сдача результата.</p></article>
+      <article><span>team</span><h3>Менеджер</h3><p>Сводки встреч, постановка задач, отчеты и командная база знаний.</p></article>
+      <article><span>content</span><h3>Маркетолог или автор</h3><p>Контент-планы, сценарии, письма, ресёрч аудитории и редактура.</p></article>
+    </div>
+    <figure class="audience-media">
+      <img src="{{ url_for('static', path='/img/media/workspace-notes.jpg') }}" alt="Рабочее место с ноутбуком и заметками">
+      <figcaption>
+        <strong>Фокус практикума — рабочий стол, документы, задачи и повторяемые процессы.</strong>
+        <span>Участники собирают сценарии для контента, ресёрча, клиентских ответов и таблиц статусов.</span>
+        <span>Каждый блок привязан к понятному артефакту: промпт, шаблон, карта workflow или чеклист.</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="section problem-outcome" id="problems">
+    <div class="messy-board">
+      <p class="board-title">До практикума</p>
+      <div class="sticky-note">Промпты теряются в чатах</div>
+      <div class="sticky-note muted">Документы начинаются с нуля</div>
+      <div class="sticky-note">Заявки и задачи обрабатываются вручную</div>
+      <div class="chaos-line"><span>хаос задач</span><span>ручная рутина</span></div>
+    </div>
+    <div class="section-copy transform-core">
+      <p class="eyebrow">Проблемы</p>
+      <h2>ИИ уже открыт в соседней вкладке, но процесс все равно разваливается</h2>
+      <ul class="text-list">
+        <li>Промпты пишутся заново и дают непредсказуемый результат.</li>
+        <li>Ресёрч, контент, документы и таблицы живут в разных местах.</li>
+        <li>Нет понятной цепочки: входные данные → ИИ → проверка → готовый артефакт.</li>
+      </ul>
+      <div class="transform-arrow" aria-hidden="true">
+        <span>До практикума</span>
+        <b></b>
+        <strong>НейроПрактика собирает систему</strong>
+        <b></b>
+        <span>После практикума</span>
+      </div>
+    </div>
+    <div class="clean-board" id="outcomes">
+      <p class="board-title">После практикума</p>
+      <div class="workflow-lane"><span>вход</span><b></b><span>промпт</span><b></b><span>результат</span></div>
+      <div class="deliverable-card">Библиотека промптов</div>
+      <div class="deliverable-card">Шаблоны документов</div>
+      <div class="deliverable-card">Карта автоматизации</div>
+    </div>
+  </section>
+
+  <section class="section deliverables-section">
+    <div class="section-heading">
+      <p class="eyebrow">Результаты</p>
+      <h2>На выходе не «знание про ИИ», а набор рабочих артефактов</h2>
+    </div>
+    <div class="deliverables-layout">
+      <img src="{{ url_for('static', path='/img/prompt-stack.svg') }}" alt="Стопка промптов, документов и таблиц">
+      <div class="deliverable-grid">
+        <article><span>prompt library</span><h3>Промпт-фреймворк</h3><p>Роль, контекст, формат, ограничения и критерии качества.</p></article>
+        <article><span>content system</span><h3>Контент-система</h3><p>Темы, тезисы, черновики, редактура и адаптация под канал.</p></article>
+        <article><span>documents</span><h3>Документы и таблицы</h3><p>КП, брифы, саммари, статусы, выводы и контрольные списки.</p></article>
+        <article><span>automation map</span><h3>Карта автоматизации</h3><p>Где достаточно промпта, а где нужна связка формы, таблицы и уведомления.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section program-section" id="program">
+    <div class="section-heading">
+      <p class="eyebrow">Программа</p>
+      <h2>Маршрут из 6 модулей: от постановки задачи к личной ИИ-системе</h2>
+    </div>
+    <div class="program-map">
+      <img src="{{ url_for('static', path='/img/module-map.svg') }}" alt="Карта шести модулей НейроПрактики">
+      <div class="module-list">
+        <article><span>01 / задача</span><h3>Старт: как ставить задачи ИИ</h3><p>Контекст, цель, ограничения, формат ответа и проверка результата.</p></article>
+        <article><span>02 / промпты</span><h3>Промпты для работы и контента</h3><p>Планы, черновики, редактура, идеи, сценарии и адаптация под аудиторию.</p></article>
+        <article><span>03 / документы</span><h3>Ресёрч, документы и таблицы</h3><p>Сбор вопросов, анализ источников, структуры документов и работа с данными.</p></article>
+        <article><span>04 / цепочки</span><h3>Автоматизация повторяющихся задач</h3><p>Вход, обработка, таблица, уведомление и контроль.</p></article>
+        <article><span>05 / шаблоны</span><h3>Личный рабочий процесс</h3><p>Библиотека промптов и инструкции для себя или команды.</p></article>
+        <article><span>06 / сборка</span><h3>ИИ-система под свою работу</h3><p>Упаковка одного реального процесса и правила поддержки.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section workflow-section" id="workflows">
+    <div class="workflow-copy">
+      <p class="eyebrow">Инструменты и процессы</p>
+      <h2>Сильный блок курса: пайплайн от входных данных до результата</h2>
+      <p>
+        Разбираем, когда нужен чат с ИИ, когда таблица, когда документ, а когда
+        простая no-code цепочка. Не автоматизируем ради автоматизации.
+      </p>
+    </div>
+    <img class="workflow-svg" src="{{ url_for('static', path='/img/ai-workflow-map.svg') }}?v=2" alt="Пайплайн: входные данные, промпт, ИИ, документ, результат">
+    <div class="workflow-recipes">
+      <div><span>Заявка клиента</span><b></b><span>Бриф</span><b></b><span>Черновик ответа</span></div>
+      <div><span>Тема контента</span><b></b><span>Ресёрч</span><b></b><span>План публикаций</span></div>
+      <div><span>Созвон</span><b></b><span>Саммари</span><b></b><span>Задачи в таблице</span></div>
+    </div>
+  </section>
+
+  <section class="section cases-section" id="cases">
+    <div class="section-heading">
+      <p class="eyebrow">Практические кейсы</p>
+      <h2>Мини-доски задач, которые похожи на настоящую работу, а не на учебные примеры</h2>
+    </div>
+    <div class="case-board">
+      <figure class="case-media">
+        <img src="{{ url_for('static', path='/img/media/workshop-laptop.jpg') }}" alt="Онлайн-обучение и работа с ноутбуком">
+        <figcaption>Практика строится вокруг реальных экранов, документов и задач, а не абстрактных лекций.</figcaption>
+      </figure>
+      <article class="case-item document-preview"><span>контент</span><h3>Контент-план на неделю</h3><p>Идеи, тезисы, структура публикаций и адаптация под канал.</p></article>
+      <article class="case-item table-preview"><span>ресёрч</span><h3>Анализ конкурентов</h3><p>Критерии сравнения, таблица наблюдений и выводы для оффера.</p></article>
+      <article class="case-item doc-preview"><span>продажи</span><h3>Коммерческое предложение</h3><p>Скелет документа, аргументы, вопросы клиенту и варианты подачи.</p></article>
+      <article class="case-item chat-preview"><span>заявки</span><h3>Обработка заявок</h3><p>Уточняющие вопросы и логика следующего сообщения.</p></article>
+      <article class="case-item checklist-preview"><span>операции</span><h3>Таблица задач и статусов</h3><p>Колонки, приоритеты, ответственные и контрольные точки.</p></article>
+      <article class="case-item script-preview"><span>черновик</span><h3>Лендинг, скрипт или письмо</h3><p>От брифа к первому варианту без пустого листа.</p></article>
+    </div>
+  </section>
+
+  <section class="section format-section" id="format">
+    <div class="format-panel">
+      <div>
+        <p class="eyebrow">Формат и расписание</p>
+        <h2>Короткий поток с живыми занятиями, практикой и разбором рабочих задач</h2>
+      </div>
+      <div class="schedule-rail">
+        <article><span>01</span><strong>4 недели</strong><p>Два занятия в неделю: теория на примерах и практическая сборка.</p></article>
+        <article><span>02</span><strong>8 встреч</strong><p>Записи, материалы, шаблоны промптов и домашние задания.</p></article>
+        <article><span>03</span><strong>Финальная сборка</strong><p>Каждый участник описывает один ИИ-процесс под свою работу.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pricing-section" id="pricing">
+    <div class="section-heading">
+      <p class="eyebrow">Тарифы</p>
+      <h2>Три формата участия без искусственного ажиотажа и обещаний чудес</h2>
+    </div>
+    <div class="pricing-grid">
+      <article>
+        <span>Самостоятельно</span>
+        <h3>7 900 ₽</h3>
+        <p>Записи, материалы, шаблоны и задания для самостоятельной сборки процесса.</p>
+        <ul><li>Доступ к материалам</li><li>Библиотека промптов</li><li>Практические задания</li></ul>
+      </article>
+      <article class="featured">
+        <div class="ribbon">рекомендуем</div>
+        <span>Практикум</span>
+        <h3>18 900 ₽</h3>
+        <p>Живые занятия, домашние задания, общий чат и разбор типовых рабочих сценариев.</p>
+        <ul><li>8 встреч в потоке</li><li>Общий чат вопросов</li><li>Разбор рабочих кейсов</li></ul>
+      </article>
+      <article>
+        <span>С сопровождением</span>
+        <h3>34 900 ₽</h3>
+        <p>Все из практикума плюс персональный разбор одного рабочего процесса.</p>
+        <ul><li>Персональный разбор</li><li>Карта внедрения</li><li>Рекомендации по шаблонам</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section mentor-section" id="mentor">
+    <div class="mentor-showcase">
+      <div class="mentor-visual">
+        <img class="mentor-photo" src="{{ url_for('static', path='/img/media/mentor-photo.jpg') }}" alt="Автор практикума по ИИ-процессам">
+        <div class="mentor-proof-card">
+          <span>автор практикума</span>
+          <strong>Рабочие процессы вместо набора случайных промптов</strong>
+        </div>
+        <div class="mentor-badge">разборы / шаблоны / workflow</div>
+      </div>
+      <div class="mentor-copy">
+        <p class="eyebrow">Ментор</p>
+        <h2>Курс ведет практик, который собирает ИИ-сценарии вокруг реальных задач, а не вокруг модных терминов</h2>
+        <p>
+          Визуальный образ показывает формат курса: один ведущий, практические разборы,
+          рабочие шаблоны и сборка сценариев под задачи участников.
+        </p>
+        <div class="mentor-stack">
+          <span>Промпты</span>
+          <span>Документы</span>
+          <span>Таблицы</span>
+          <span>No-code цепочки</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq-section" id="faq">
+    <aside class="faq-note">
+      <p class="eyebrow">Перед заявкой</p>
+      <h2>Честные ответы без инфобизнес-тумана</h2>
+      <p>Курс не обещает заменить команду или дать быстрые деньги. Он помогает собрать рабочую систему для повторяющихся задач.</p>
+    </aside>
+    <div class="faq-list">
+      <details open>
+        <summary>Нужен ли опыт программирования?</summary>
+        <p>Нет. Фокус курса — промпты, рабочие процессы, документы, таблицы и no-code мышление.</p>
+      </details>
+      <details>
+        <summary>Будет ли полный разбор всех ИИ-сервисов?</summary>
+        <p>Нет. Мы берем ограниченный набор инструментов и учимся выбирать их под задачу, а не коллекционировать новинки.</p>
+      </details>
+      <details>
+        <summary>Можно прийти со своей задачей?</summary>
+        <p>Да. Лучше всего курс работает, когда у участника есть реальный процесс: контент, заявки, документы, ресёрч или клиентская коммуникация.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section apply-section" id="apply">
+    <div class="apply-visual">
+      <p class="eyebrow">Заявка</p>
+      <h2>Расскажите, какой рабочий процесс хотите ускорить</h2>
+      <div class="apply-checklist">
+        <span>1. Уточним роль и задачу</span>
+        <span>2. Подскажем подходящий формат</span>
+        <span>3. Вернемся с деталями потока</span>
+      </div>
+      <figure class="apply-media">
+        <img src="{{ url_for('static', path='/img/media/workshop-laptop.jpg') }}" alt="Рабочая сессия за ноутбуком">
+      </figure>
+      <p>Форма пока отправляет демо-заявку без полной валидации. Проверка полей будет добавлена отдельной задачей.</p>
+    </div>
+    <form class="application-form" method="post" action="/apply">
+      <label>
+        Имя
+        <input type="text" name="name" autocomplete="name">
+      </label>
+      <label>
+        Телефон или Telegram
+        <input type="text" name="phone_or_telegram" autocomplete="tel">
+      </label>
+      <label>
+        Роль или формат работы
+        <input type="text" name="role" placeholder="Например: предприниматель, маркетолог, менеджер">
+      </label>
+      <label>
+        Что хотите улучшить с помощью ИИ
+        <textarea name="goal" rows="4"></textarea>
+      </label>
+      <label>
+        Интересующий формат
+        <select name="format">
+          <option value="">Выберите формат</option>
+          <option>Самостоятельно</option>
+          <option>Практикум</option>
+          <option>С сопровождением</option>
+        </select>
+      </label>
+      <label>
+        Комментарий
+        <textarea name="comment" rows="3"></textarea>
+      </label>
+      <button class="button" type="submit">Отправить демо-заявку</button>
+    </form>
+  </section>
+{% endblock %}

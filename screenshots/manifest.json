@@ -1,0 +1,95 @@
+{
+  "baseUrl": "http://127.0.0.1:8000/",
+  "generatedAt": "2026-05-13T13:53:40.250Z",
+  "deviceScaleFactor": 2,
+  "shots": [
+    {
+      "file": "01-hero-desktop.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 2880,
+      "outputHeight": 1546,
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 773,
+      "note": "Hero and sticky header only."
+    },
+    {
+      "file": "02-tools-ecosystem.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 2880,
+      "outputHeight": 1292,
+      "x": 0,
+      "y": 773,
+      "width": 1440,
+      "height": 646,
+      "note": "Tool ecosystem and workflow strip."
+    },
+    {
+      "file": "03-audience-media.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 2880,
+      "outputHeight": 2434,
+      "x": 0,
+      "y": 1419,
+      "width": 1440,
+      "height": 1217,
+      "note": "Audience cards and media block."
+    },
+    {
+      "file": "04-before-after-workflow.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 2880,
+      "outputHeight": 1830,
+      "x": 0,
+      "y": 2636,
+      "width": 1440,
+      "height": 915,
+      "note": "Before/after transformation."
+    },
+    {
+      "file": "05-results-program.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 2880,
+      "outputHeight": 2714,
+      "x": 0,
+      "y": 4371,
+      "width": 1440,
+      "height": 1357,
+      "note": "Program section chosen because it is stronger than combining results and program in one cramped frame."
+    },
+    {
+      "file": "06-pricing-mentor.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 2880,
+      "outputHeight": 1400,
+      "x": 0,
+      "y": 9738,
+      "width": 1440,
+      "height": 700,
+      "note": "Mentor section chosen because pricing plus mentor does not fit cleanly together."
+    },
+    {
+      "file": "07-application-desktop.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 2880,
+      "outputHeight": 2242,
+      "x": 0,
+      "y": 11124,
+      "width": 1440,
+      "height": 1121,
+      "note": "Application form and left conversion panel."
+    },
+    {
+      "file": "08-mobile-hero.png",
+      "deviceScaleFactor": 2,
+      "outputWidth": 780,
+      "outputHeight": 1688,
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 844,
+      "note": "Optional mobile hero viewport."
+    }
+  ]
+}

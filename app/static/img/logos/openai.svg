@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ChatGPT icon mark">
+  <rect width="64" height="64" rx="18" fill="#E0F2FE"/>
+  <g stroke="#0369A1" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31.8 13.5c6.5 0 10.7 5.4 9.6 11.2l-9.4-5.4-9 5.2"/>
+    <path d="M48.2 23.6c3.2 5.6.7 12.1-4.9 14.1v-10.8l-9-5.2"/>
+    <path d="M44.2 45.8c-3.3 5.6-10 6.8-14.4 2.9l9.4-5.5v-10.4"/>
+    <path d="M32.2 50.5c-6.5 0-10.7-5.4-9.6-11.2l9.4 5.4 9-5.2"/>
+    <path d="M15.8 40.4c-3.2-5.6-.7-12.1 4.9-14.1v10.8l9 5.2"/>
+    <path d="M19.8 18.2c3.3-5.6 10-6.8 14.4-2.9l-9.4 5.5v10.4"/>
+  </g>
+  <circle cx="32" cy="32" r="5.8" fill="#BAE6FD" stroke="#0369A1" stroke-width="3"/>
+</svg>

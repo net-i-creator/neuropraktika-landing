@@ -1,0 +1,31 @@
+<svg width="760" height="360" viewBox="0 0 760 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Орбита инструментов</title>
+  <desc id="desc">Схема инструментов вокруг практического рабочего процесса</desc>
+  <rect width="760" height="360" rx="36" fill="#08111F"/>
+  <circle cx="380" cy="180" r="126" stroke="#22D3EE" stroke-opacity=".22"/>
+  <circle cx="380" cy="180" r="80" stroke="#7CFF4F" stroke-opacity=".22"/>
+  <circle cx="380" cy="180" r="36" fill="#7CFF4F"/>
+  <text x="380" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#08111F">ИИ</text>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700">
+    <rect x="72" y="64" width="128" height="48" rx="16" fill="#111827" stroke="#2563EB"/>
+    <text x="136" y="94" text-anchor="middle" fill="#FFFFFF">ChatGPT</text>
+    <rect x="248" y="34" width="112" height="48" rx="16" fill="#111827" stroke="#22D3EE"/>
+    <text x="304" y="64" text-anchor="middle" fill="#FFFFFF">Gemini</text>
+    <rect x="424" y="34" width="112" height="48" rx="16" fill="#111827" stroke="#7CFF4F"/>
+    <text x="480" y="64" text-anchor="middle" fill="#FFFFFF">Claude</text>
+    <rect x="566" y="80" width="118" height="48" rx="16" fill="#111827" stroke="#2563EB"/>
+    <text x="625" y="110" text-anchor="middle" fill="#FFFFFF">Notion</text>
+    <rect x="558" y="234" width="138" height="48" rx="16" fill="#111827" stroke="#22D3EE"/>
+    <text x="627" y="264" text-anchor="middle" fill="#FFFFFF">Sheets</text>
+    <rect x="412" y="278" width="122" height="48" rx="16" fill="#111827" stroke="#7CFF4F"/>
+    <text x="473" y="308" text-anchor="middle" fill="#FFFFFF">Telegram</text>
+    <rect x="236" y="278" width="118" height="48" rx="16" fill="#111827" stroke="#2563EB"/>
+    <text x="295" y="308" text-anchor="middle" fill="#FFFFFF">Canva</text>
+    <rect x="78" y="228" width="112" height="48" rx="16" fill="#111827" stroke="#22D3EE"/>
+    <text x="134" y="258" text-anchor="middle" fill="#FFFFFF">Make</text>
+  </g>
+  <path d="M190 102C252 144 298 164 344 174" stroke="#22D3EE" stroke-opacity=".45"/>
+  <path d="M490 80C462 118 436 144 410 162" stroke="#7CFF4F" stroke-opacity=".5"/>
+  <path d="M560 258C496 232 450 211 414 194" stroke="#22D3EE" stroke-opacity=".45"/>
+  <path d="M196 246C254 224 298 204 346 188" stroke="#2563EB" stroke-opacity=".5"/>
+</svg>

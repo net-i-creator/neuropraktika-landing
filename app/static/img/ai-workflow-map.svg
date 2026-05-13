@@ -1,0 +1,33 @@
+<svg width="920" height="360" viewBox="0 0 920 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Карта рабочего процесса с ИИ</title>
+  <desc id="desc">Пайплайн от входных данных к результату через промпт, ИИ, документ и автоматизацию</desc>
+  <rect width="920" height="360" rx="34" fill="#0B1220"/>
+  <path d="M70 180H850" stroke="#22D3EE" stroke-opacity=".28" stroke-width="2"/>
+  <g font-family="Arial, sans-serif">
+    <g>
+      <circle cx="96" cy="180" r="34" fill="#2563EB"/>
+      <text x="96" y="185" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">Вход</text>
+      <text x="96" y="245" text-anchor="middle" font-size="13" fill="#CBD5E1">заявка / тема / созвон</text>
+    </g>
+    <g>
+      <rect x="198" y="132" width="128" height="96" rx="18" fill="#111827" stroke="#22D3EE"/>
+      <text x="262" y="168" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">Промпт</text>
+      <text x="262" y="193" text-anchor="middle" font-size="12" fill="#CBD5E1">контекст + формат</text>
+    </g>
+    <g>
+      <rect x="394" y="116" width="132" height="128" rx="24" fill="#7CFF4F"/>
+      <text x="460" y="172" text-anchor="middle" font-size="30" font-weight="900" fill="#08111F">ИИ</text>
+      <text x="460" y="204" text-anchor="middle" font-size="13" font-weight="700" fill="#08111F">черновик</text>
+    </g>
+    <g>
+      <rect x="594" y="132" width="132" height="96" rx="18" fill="#111827" stroke="#2563EB"/>
+      <text x="660" y="168" text-anchor="middle" font-size="16" font-weight="800" fill="#fff">Документ</text>
+      <text x="660" y="193" text-anchor="middle" font-size="12" fill="#CBD5E1">таблица / письмо</text>
+    </g>
+    <g>
+      <rect x="766" y="138" width="116" height="84" rx="24" fill="#22D3EE"/>
+      <text x="824" y="174" text-anchor="middle" font-size="16" font-weight="900" fill="#08111F">Результат</text>
+      <text x="824" y="197" text-anchor="middle" font-size="13" font-weight="800" fill="#08111F">и контроль</text>
+    </g>
+  </g>
+</svg>
